@@ -1,11 +1,16 @@
-# Nexus
+# Nexus — Conhecimento que transforma
 
-**Conhecimento que transforma.**
+Ecossistema de produtos para aprendizagem e desenvolvimento tecnológico.
 
-Ecossistema de projetos tecnológicos. Seu primeiro produto é a [Nexus Academy](./nexus-academy/), plataforma de aprendizado de programação.
+## Produtos
 
-## Projetos
+- [Nexus Academy](nexus-academy/): trilhas de Python II e JavaScript I, aulas, atividades e acompanhamento local.
+- [Nexus Lab](nexus-lab/): editor independente para experimentar JavaScript e Python no navegador.
 
-- **Nexus Academy 2.0** — Python II e JavaScript I, com aulas, avaliações e laboratórios.
+## Executar localmente
 
-O GitHub Pages pode publicar a raiz da branch `main`.
+Na raiz do repositório, execute `python -m http.server 8000` e acesse `http://localhost:8000/`.
+
+## GitHub Pages
+
+Configure **Settings → Pages → Deploy from a branch → main → / (root)**. A página inicial é o portal do ecossistema. O Python utiliza Pyodide e requer conexão para carregar o interpretador. Os rascunhos e o progresso são armazenados localmente no navegador.

@@ -23,6 +23,6 @@ Acesse `http://localhost:8000/nexus-academy/` no navegador. É necessário servi
 
 ## GitHub Pages
 
-Em Settings > Pages, selecione Deploy from a branch, branch `main` e diretório `/ (root)`. A raiz do site encaminha para a Academy.
+Em Settings > Pages, selecione Deploy from a branch, branch `main` e diretório `/ (root)`. A raiz do site apresenta o ecossistema Nexus; a Academy está em `/nexus-academy/`.
 
 A versão atual não oferece contas individuais, banco de dados centralizado ou monetização. Certificados são demonstrativos.
