@@ -1,0 +1,4 @@
+/* Nexus holographic identity: shared surfaces, brand and typography. */
+:root{color-scheme:dark;--bg:#0c0a08;--side:#100d0a;--panel:#16120d;--panel2:#21170f;--border:#3a2b1c;--text:#f6ead6;--muted:#b0a393;--brand:#f7b34d;--accent:#f7b34d;--gold:#f7b34d;--mint:#7ee0c5;--blue:#9dc4ff;--violet:#c6b0ef;--amber:#ffcb79;--radius:15px;--shadow:0 12px 35px #0005}
+:focus-visible{outline-color:var(--gold)}
+::selection{background:#f7b34d;color:#21170f}
