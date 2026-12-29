@@ -13,5 +13,5 @@ Na raiz do repositório, execute `python -m http.server 8000` e acesse `http://l
 
 ## GitHub Pages
 
-Configure **Settings → Pages → Deploy from a branch → main → / (root)**. A página inicial é o Núcleo Holográfico interativo, com acesso aos produtos. Academy e Lab compartilham a identidade visual dourada e os fundos escuros do ecossistema. O Python utiliza Pyodide e requer conexão para carregar o interpretador. Os rascunhos e o progresso são armazenados localmente no navegador.
+Configure **Settings → Pages → Deploy from a branch → main → / (root)**. A página inicial reúne a apresentação do ecossistema, o Núcleo Holográfico interativo e o catálogo de produtos, com acesso direto à Academy e ao Lab. Academy e Lab compartilham a identidade visual dourada e os fundos escuros do ecossistema. O Python utiliza Pyodide e requer conexão para carregar o interpretador. Os rascunhos e o progresso são armazenados localmente no navegador.
 
